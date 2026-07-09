@@ -1,0 +1,28 @@
+{
+  "projects_dir": "/home/YOU/.claude/projects/-home-YOU",
+  "primary_model_substring": "fable",
+  "tmux_target": "cc:0",
+  "claude_bin": "claude",
+  "workdir": "/home/YOU",
+  "backup_dir": "/home/YOU/.switchback_backups",
+
+  "guard": {
+    "state_file": "/home/YOU/.switchback_guard_state.json",
+    "scan_window_seconds": 900,
+    "throttle_seconds": 600,
+    "button_url": "https://your.domain/switchback/?t=YOUR_TOKEN"
+  },
+
+  "notify": {
+    "webhook": "",
+    "webhook_headers": {},
+    "command": ""
+  },
+
+  "listener": {
+    "host": "127.0.0.1",
+    "port": 8020,
+    "token_file": "/etc/switchback/token",
+    "switchback_command": null
+  }
+}
